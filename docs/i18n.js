@@ -350,22 +350,27 @@ const STORE = {
 // versione senza server (GitHub Pages): alcuni siti non permettono il download diretto
 const STATIC = {
   it: {
+    'lib.emptyTextStatic': "Aggiungi un libro da un file sul dispositivo (EPUB, PDF, TXT) o da un link a Internet Archive o a un PDF/EPUB online.",
     'imp.blocked': 'Questo sito non permette di scaricare il libro direttamente dall\'app. Scarica il file (EPUB, PDF o TXT) dal sito e aggiungilo con «Da file».',
     'add.noProxy': 'Funzionano i link a siti che permettono il download diretto (es. Internet Archive). Per Project Gutenberg, Liber Liber e simili: scarica il file dal sito e aggiungilo con «Da file».'
   },
   en: {
+    'lib.emptyTextStatic': "Add a book from a file on your device (EPUB, PDF, TXT) or from a link to Internet Archive or an online PDF/EPUB.",
     'imp.blocked': 'This website does not allow the app to download the book directly. Download the file (EPUB, PDF or TXT) from the website and add it with “From file”.',
     'add.noProxy': 'Links to websites that allow direct downloads work (e.g. Internet Archive). For Project Gutenberg, Liber Liber and similar: download the file from the website and add it with “From file”.'
   },
   es: {
+    'lib.emptyTextStatic': "Añade un libro desde un archivo de tu dispositivo (EPUB, PDF, TXT) o desde un enlace a Internet Archive o a un PDF/EPUB en línea.",
     'imp.blocked': 'Este sitio no permite que la app descargue el libro directamente. Descarga el archivo (EPUB, PDF o TXT) del sitio y añádelo con «Desde archivo».',
     'add.noProxy': 'Funcionan los enlaces a sitios que permiten la descarga directa (p. ej. Internet Archive). Para Project Gutenberg, Liber Liber y similares: descarga el archivo del sitio y añádelo con «Desde archivo».'
   },
   fr: {
+    'lib.emptyTextStatic': "Ajoutez un livre depuis un fichier de votre appareil (EPUB, PDF, TXT) ou depuis un lien vers Internet Archive ou un PDF/EPUB en ligne.",
     'imp.blocked': 'Ce site ne permet pas à l’app de télécharger le livre directement. Téléchargez le fichier (EPUB, PDF ou TXT) depuis le site et ajoutez-le avec « Depuis un fichier ».',
     'add.noProxy': 'Les liens vers des sites qui autorisent le téléchargement direct fonctionnent (ex. Internet Archive). Pour Project Gutenberg, Liber Liber et similaires : téléchargez le fichier depuis le site et ajoutez-le avec « Depuis un fichier ».'
   },
   de: {
+    'lib.emptyTextStatic': "Füge ein Buch aus einer Datei auf deinem Gerät (EPUB, PDF, TXT) oder über einen Link zu Internet Archive oder einem Online-PDF/EPUB hinzu.",
     'imp.blocked': 'Diese Website erlaubt der App nicht, das Buch direkt herunterzuladen. Lade die Datei (EPUB, PDF oder TXT) von der Website herunter und füge sie über „Aus Datei“ hinzu.',
     'add.noProxy': 'Links zu Websites, die direkte Downloads erlauben, funktionieren (z. B. Internet Archive). Für Project Gutenberg, Liber Liber u. Ä.: Datei von der Website herunterladen und über „Aus Datei“ hinzufügen.'
   }

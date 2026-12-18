@@ -131,7 +131,7 @@ function viewLibrary() {
   if (!S.books.length) {
     return `<div class="head"><div><h1>${t('app.title')}</h1><p class="sub">${t('lib.none')}</p></div></div>
     <div class="empty card"><h2>${t('lib.emptyTitle')}</h2>
-      <p>${t('lib.emptyText')}</p>
+      <p>${t(S.proxy ? 'lib.emptyText' : 'lib.emptyTextStatic')}</p>
       <div class="row" style="justify-content:center;margin-top:12px">
         <button class="btn primary" data-action="goto-add" data-tab="link">${t('lib.addLink')}</button>
         <button class="btn" data-action="goto-add" data-tab="file">${t('lib.addFile')}</button>
@@ -326,7 +326,7 @@ function viewAdd() {
         <input id="url" type="url" inputmode="url" autocomplete="off" placeholder="https://www.gutenberg.org/ebooks/…" value="${h(S.addUrl)}" ${S.busy ? 'disabled' : ''}></label>
       <button class="btn primary big" ${S.busy ? 'disabled' : ''}>${t('add.analyze')}</button>
     </form>
-    <div class="sources"><span>PDF</span><span>EPUB</span><span>TXT</span><span>Project Gutenberg</span><span>Internet Archive</span><span>Liber Liber</span><span>Wikisource</span><span>${t('add.web')}</span></div>
+    <div class="sources"><span>PDF</span><span>EPUB</span><span>TXT</span>${S.proxy ? `<span>Project Gutenberg</span><span>Internet Archive</span><span>Liber Liber</span><span>Wikisource</span><span>${t('add.web')}</span>` : `<span>Internet Archive</span>`}</div>
     ${!S.proxy ? `<p class="small muted" style="margin:0">${t('add.noProxy')}</p>` : ''}
     ${S.proxy && !S.books.length && !d ? `<div class="stack" style="gap:4px"><span class="label">${t('add.try')}</span>${EXAMPLES.map(([x, u]) => `<button class="btn" style="justify-content:flex-start" data-action="example" data-url="${u}">${h(x)}</button>`).join('')}</div>` : ''}` : `
     <label class="btn primary big" for="file" ${S.busy ? 'aria-disabled="true"' : ''}>${t('add.choose')}</label>
