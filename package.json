@@ -1,0 +1,13 @@
+{
+  "name": "libreria-personale",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Libreria personale di libri con ricerca per parole e per concetti (PWA)",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

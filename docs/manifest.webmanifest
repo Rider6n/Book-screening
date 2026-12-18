@@ -1,0 +1,19 @@
+{
+  "name": "La mia libreria",
+  "short_name": "Libreria",
+  "description": "I tuoi libri, cercabili per parole e per concetti.",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FBFBF9",
+  "theme_color": "#0F6E6E",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ],
+  "share_target": {
+    "action": "./",
+    "method": "GET",
+    "params": { "title": "title", "text": "text", "url": "url" }
+  }
+}
